@@ -2,7 +2,7 @@
 <a href="https://duckduckgo.com"> duckduckgo </a><br>
 <h1>games</h1>
 <h3><a href="https://newllunchbox7.github.io">rhythm game guide site (extremely unfinished DO NOT USE)</a></h3>
-<a href="https://cjdgrevival.com"> cjdgrevival(taiko) </a><br>
+<a href="https://cjdgrevival.com"> cjdgrevival(taiko) </a> [ dead, got shut down by namco :( ]<br>
 <a href="https://hectickiwi.github.io/Web-Osu-Mania"> web osu mania (broken when using sign-in) </a><br>
 <a href="https://rhythm-plus.com/">rhythm plus (lowk buns)</a><br>
 <a href="https://v2.rhythm-plus.com/">rhythm plus v2 (play web osu mania)</a><br>
